@@ -12,7 +12,7 @@ This script centralizes environment-wide settings used by other scripts.
 
 ---
 
-### `secure`
+### `secure.sh`
 Handles **SSH server hardening and security configuration**, including:
 - Disabling password authentication  
 - Enforcing SSH keys  
@@ -39,8 +39,15 @@ These scripts are designed to:
 - Prepare systems for security testing  
 - Support homelabs and controlled test environments  
 
+## ✅ Recommended Usage
 
+1. Review each script before running  
+2. Run `global` first  
+3. Run `secure` to harden SSH  
+4. Run `tools.sh` only if you are building a security lab  
+5. Always keep one active SSH session open while testing changes
 ---
+
 
 ## ⚠️ Security Disclaimer
 
@@ -55,19 +62,9 @@ These scripts **modify critical system security settings**, including SSH authen
 - The author assumes **no responsibility for data loss, system misconfiguration, or downtime**
 
 These tools are intended for **educational, testing, and lab use only** — not for unauthorized access or misuse.
-
+ You should always understand what a script does before running it on any system.
 ---
 
-## ✅ Recommended Usage
+  
 
-1. Review each script before running  
-2. Run `global` first  
-3. Run `secure` to harden SSH  
-4. Run `tools.sh` only if you are building a security lab  
-5. Always keep one active SSH session open while testing changes  
 
----
-
-## 🧠 Notes
-
-These scripts are intentionally kept **minimal and practical** — they are designed to save time, not hide complexity. You should always understand what a script does before running it on any system.
