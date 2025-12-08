@@ -60,9 +60,13 @@ These scripts **modify critical system security settings**, including SSH authen
 - Keep a **console or recovery access method available**
 - Review all scripts before execution
 - The author assumes **no responsibility for data loss, system misconfiguration, or downtime**
+
+
 ---
+
+## 🧠 Notes
 These tools are intended for **educational, testing, and lab use only** — not for unauthorized access or misuse.You should always understand what a script does before running it on any system.
----
+
 
   
 
